@@ -1,6 +1,12 @@
 {
  "versions": [
   {
+   "build": "20261203-220052",
+   "date": "2026-12-03T22:00:52.615Z",
+   "version": "0.1.0",
+   "notes": "Old Russian translations (public domain, 19th - early 20th century): Zhukovsky, Pavsky, Porfiry, Khvolson, Levison, Steinberg, Mandelstam and others, 16 modules"
+  },
+  {
    "build": "20261203-214027",
    "date": "2026-12-03T21:40:27.229Z",
    "version": "0.1.0",
@@ -1249,5 +1255,5 @@
    "notes": "Тестовое приложение (стейджинг), живой поиск, ссылки «Ин 3 6»"
   }
  ],
- "latest": "20261203-214027"
+ "latest": "20261203-220052"
 }
