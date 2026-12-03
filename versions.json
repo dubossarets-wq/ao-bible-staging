@@ -1,6 +1,12 @@
 {
  "versions": [
   {
+   "build": "20261203-220800",
+   "date": "2026-12-03T22:08:00.310Z",
+   "version": "0.1.0",
+   "notes": "Interlinear: translation chosen from a menu row; Vinokurov named for both Testaments; the Vinokurov module updates itself; scroll check in smoke test starts at the chapter top"
+  },
+  {
    "build": "20261203-220052",
    "date": "2026-12-03T22:00:52.615Z",
    "version": "0.1.0",
@@ -1255,5 +1261,5 @@
    "notes": "Тестовое приложение (стейджинг), живой поиск, ссылки «Ин 3 6»"
   }
  ],
- "latest": "20261203-220052"
+ "latest": "20261203-220800"
 }
