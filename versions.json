@@ -1,6 +1,12 @@
 {
  "versions": [
   {
+   "build": "20261203-223117",
+   "date": "2026-12-03T22:31:17.458Z",
+   "version": "0.1.0",
+   "notes": "Module library: filter by translation kind - all, regular translations or interlinears"
+  },
+  {
    "build": "20261203-221943",
    "date": "2026-12-03T22:19:43.940Z",
    "version": "0.1.0",
@@ -1267,5 +1273,5 @@
    "notes": "Тестовое приложение (стейджинг), живой поиск, ссылки «Ин 3 6»"
   }
  ],
- "latest": "20261203-221943"
+ "latest": "20261203-223117"
 }
