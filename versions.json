@@ -1,6 +1,12 @@
 {
  "versions": [
   {
+   "build": "20261203-214027",
+   "date": "2026-12-03T21:40:27.229Z",
+   "version": "0.1.0",
+   "notes": "Septuagint interlinear: A. Vinokurov's translation under the Greek words (OT books of the interlinear module); Strong-number only dictionary glosses; remove 'with the author's permission'"
+  },
+  {
    "build": "20261203-212451",
    "date": "2026-12-03T21:24:51.577Z",
    "version": "0.1.0",
@@ -1243,5 +1249,5 @@
    "notes": "Тестовое приложение (стейджинг), живой поиск, ссылки «Ин 3 6»"
   }
  ],
- "latest": "20261203-212451"
+ "latest": "20261203-214027"
 }
