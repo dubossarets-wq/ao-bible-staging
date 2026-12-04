@@ -1,6 +1,12 @@
 {
  "versions": [
   {
+   "build": "20261204-094805",
+   "date": "2026-12-04T09:48:05.749Z",
+   "version": "0.1.0",
+   "notes": "Player: lyrics like Apple Music (active verse near the top, others 10% smaller, cascade, no blur while scrolling until a verse is tapped, long verses fit); slim sliders that thicken while dragging"
+  },
+  {
    "build": "20261204-091435",
    "date": "2026-12-04T09:14:35.678Z",
    "version": "0.1.0",
@@ -1303,5 +1309,5 @@
    "notes": "Тестовое приложение (стейджинг), живой поиск, ссылки «Ин 3 6»"
   }
  ],
- "latest": "20261204-091435"
+ "latest": "20261204-094805"
 }
