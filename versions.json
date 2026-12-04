@@ -1,6 +1,12 @@
 {
  "versions": [
   {
+   "build": "20261204-103922",
+   "date": "2026-12-04T10:39:22.438Z",
+   "version": "0.1.0",
+   "notes": "Player: text picker with every installed translation (interlinears and online ones too) grouped by language; interlinear verses in lyrics sized to fit; glass chips"
+  },
+  {
    "build": "20261204-094805",
    "date": "2026-12-04T09:48:05.749Z",
    "version": "0.1.0",
@@ -1309,5 +1315,5 @@
    "notes": "Тестовое приложение (стейджинг), живой поиск, ссылки «Ин 3 6»"
   }
  ],
- "latest": "20261204-094805"
+ "latest": "20261204-103922"
 }
