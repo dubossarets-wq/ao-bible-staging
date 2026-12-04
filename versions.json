@@ -1,6 +1,12 @@
 {
  "versions": [
   {
+   "build": "20261204-083744",
+   "date": "2026-12-04T08:37:44.572Z",
+   "version": "0.1.0",
+   "notes": "Interlinear reading view: keep the original word for words without a Strong number"
+  },
+  {
    "build": "20261204-081904",
    "date": "2026-12-04T08:19:04.708Z",
    "version": "0.1.0",
@@ -1285,5 +1291,5 @@
    "notes": "Тестовое приложение (стейджинг), живой поиск, ссылки «Ин 3 6»"
   }
  ],
- "latest": "20261204-081904"
+ "latest": "20261204-083744"
 }
